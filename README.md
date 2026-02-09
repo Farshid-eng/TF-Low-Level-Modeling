@@ -50,11 +50,6 @@ This repository serves as a learning-oriented reference for such scenarios.
 
 🚀 How to Run
 
-Clone the repository:
-
-git clone https://github.com/your-username/your-repo-name.git
-
-
 Open the notebook:
 
 jupyter notebook "Low Level Modeling.ipynb"
